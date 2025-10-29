@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed's Fitness</title>
+</head>
+
+<body>
+    <Style>
+        * {
+            color: white;
+        }
+        
+        body{
+            padding: 0px;
+            margin: 0px;
+            
+        }
+        .main::before{
+            content: "";
+            background: url(barbell-1839086_1280.jpg);
+            position:absolute ;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+
+        }
+
+
+        .left {
+            position: absolute;
+            top: 5px;
+            left: 25px;
+            color: white;
+            /*            border: 2px solid red;*/
+            display: inline-block;
+
+        }
+
+
+        .left img {
+            width: 80px;
+            filter: invert(100%);
+        }
+
+        .left h4 {
+            line-height: 0px;
+            font-size: 11px;
+            margin-top: 1px;
+        }
+        .mid {
+            color: white;
+            /*border: 2px solid red;*/
+            display: block;
+            width: 650px;
+            margin: 30px auto;
+            padding: 0px 65px;
+        }
+
+        .mid ul {
+            overflow: auto;
+        }
+
+        .mid li {
+            float: left;
+            display: block;
+        }
+
+        .mid a {
+            color: grey;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .mid a:hover,
+        .mid a.active {
+            color: white;
+            font-size: 20px;
+        }
+
+        .right {
+            position: absolute;
+            top: 15px;
+            right: 34px;
+            color: white;
+            /*            border: 2px solid red;
+  */
+            display: inline-block;
+            padding: 5px 12px;
+        }
+
+        .btn {
+            background-color: transparent;
+            color: white;
+            padding: 3px 9px;
+            margin: 0px 5px;
+            border: 2px solid rgb(75, 75, 75);
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background-color: rgb(55, 55, 55);
+        }
+
+        .container {
+            width: 550px;
+            border: 5px solid white;
+            border-radius: 5px;
+            padding: 10px 20px;
+            margin: 80px 0px;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column ;
+            /* animation : animation-name animation-duration animation-timing-function animation-delay animation-iteration-count animation-fil-mode*/
+            position: relative;
+            /*animation: ahmed 3s ease-in-out 0s 1 forwards ;*/
+        }
+        /*@keyframes ahmed{
+            0%{
+                top: 0px ;
+                left: 0px;
+            }
+            100%{
+                top: 0px;
+                left: 410px;
+            }
+            
+        }
+        */
+        .container h1{
+            text-align: center;
+        }
+        
+        .container input{
+            display: block;
+            margin:14px auto ;
+            padding: 5px 50px;
+            text-align: center;
+            border-radius: 5px;
+            width: 30%;
+            color: black;
+        }
+         .container button{
+            width: 100px;
+            display: block;
+            margin: 30px auto;
+        }
+    </Style>
+</body>
+<div class="main">
+<header>
+    <div class="left"><img src="04012019-25.jpg" alt="">
+        <h4>Ahmed's Fitness</h4>
+    </div>
+    <div class="navbar">
+    <div class="mid">
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Fitness Calculator</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </div>
+</div>
+    <div class="right"><button class="btn">Call us </button><button class="btn">Email Us</button></div>
+</header>
+<div class="container">
+    <h1>Join me</h1>
+    <input type="text" placeholder="Enter Your Name">
+    <input type="text" placeholder="Enter Your Age">
+    <input type="text" placeholder="Enter Your Phone">
+    <input type="text" placeholder="Enter Your E-mail">
+    <button class="btn">Submit</button>
+</div>
+</div>
+</html>
